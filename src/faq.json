@@ -1,0 +1,282 @@
+[
+  {
+    "id": "admissions-ug-deadline",
+    "category": "Admissions",
+    "question": "When is the undergraduate application deadline?",
+    "answer": "Undergraduate applications usually close about four weeks before classes begin. Confirm exact dates in the admissions portal for your intake.",
+    "keywords": ["undergraduate", "application deadline", "admissions", "intake"]
+  },
+  {
+    "id": "admissions-pg-documents",
+    "category": "Admissions",
+    "question": "What documents are required for postgraduate admission?",
+    "answer": "Most postgraduate applications require transcripts, degree certificate, ID proof, statement of purpose, and recommendation letters if applicable.",
+    "keywords": ["postgraduate", "documents", "transcripts", "SOP", "recommendation"]
+  },
+  {
+    "id": "admissions-transfer-credit",
+    "category": "Admissions",
+    "question": "How do I request transfer credit evaluation?",
+    "answer": "Submit your previous course syllabus and official transcript through the academic records office. Transfer credit decisions are shared before registration closes.",
+    "keywords": ["transfer credit", "evaluation", "transcript", "syllabus"]
+  },
+  {
+    "id": "academics-leave-absence",
+    "category": "Academics",
+    "question": "How do I apply for a leave of absence?",
+    "answer": "You can apply by submitting a leave request form with supporting documents through the student portal. Department approval is required before leave is finalized.",
+    "keywords": ["leave of absence", "leave request", "student portal", "approval"]
+  },
+  {
+    "id": "academics-exam-schedule",
+    "category": "Examinations",
+    "question": "Where can I find the exam schedule?",
+    "answer": "Exam schedules are published in the examination section of the student portal and on the department notice board.",
+    "keywords": ["exam schedule", "timetable", "student portal", "notice board"]
+  },
+  {
+    "id": "academics-attendance-minimum",
+    "category": "Academics",
+    "question": "What is the minimum attendance requirement?",
+    "answer": "Most courses require at least 75% attendance. Some departments may set higher requirements for labs or professional modules.",
+    "keywords": ["minimum attendance", "attendance requirement", "75%"]
+  },
+  {
+    "id": "academics-attendance-shortage",
+    "category": "Academics",
+    "question": "What happens if my attendance is below the requirement?",
+    "answer": "If attendance falls below the required threshold, you may be barred from internal assessments or end-semester exams unless approved under shortage rules.",
+    "keywords": ["attendance shortage", "below attendance", "barred", "exam eligibility"]
+  },
+  {
+    "id": "academics-course-registration-window",
+    "category": "Academics",
+    "question": "When does semester course registration open?",
+    "answer": "Registration windows are announced before each semester in the academic calendar. Students should complete enrollment within the portal deadline.",
+    "keywords": ["course registration", "semester", "academic calendar", "enrollment"]
+  },
+  {
+    "id": "academics-add-drop-deadline",
+    "category": "Academics",
+    "question": "Can I add or drop a course after registration?",
+    "answer": "Yes, add/drop is usually allowed during the first one to two weeks of the semester, subject to seat availability and department rules.",
+    "keywords": ["add drop", "course change", "registration", "deadline"]
+  },
+  {
+    "id": "academics-retake-policy",
+    "category": "Academics",
+    "question": "How do I retake a failed course?",
+    "answer": "You can retake a failed course in a later semester when it is offered. Register during the retake window and pay any required exam or course fee.",
+    "keywords": ["retake", "failed course", "repeat course", "exam fee"]
+  },
+  {
+    "id": "academics-makeup-exam",
+    "category": "Examinations",
+    "question": "Is there a policy for make-up exams?",
+    "answer": "Make-up exams are generally offered only for valid medical or emergency reasons with approved supporting documents submitted by the deadline.",
+    "keywords": ["make-up exam", "missed exam", "medical reason", "emergency"]
+  },
+  {
+    "id": "academics-plagiarism",
+    "category": "Academics",
+    "question": "What is the plagiarism policy?",
+    "answer": "Plagiarism is treated as academic misconduct. Penalties may include assignment rejection, grade reduction, or disciplinary action based on severity.",
+    "keywords": ["plagiarism", "academic misconduct", "penalty"]
+  },
+  {
+    "id": "fees-payment-methods",
+    "category": "Finance",
+    "question": "How can I pay tuition fees?",
+    "answer": "Tuition fees can usually be paid through online banking, card payment in the portal, or approved bank challan methods.",
+    "keywords": ["tuition fee", "payment", "online banking", "challan"]
+  },
+  {
+    "id": "fees-late-payment",
+    "category": "Finance",
+    "question": "Is there a late fee for delayed payment?",
+    "answer": "Yes, late payment may attract a penalty after the due date. The exact amount is published in the finance notifications each term.",
+    "keywords": ["late fee", "penalty", "due date", "finance"]
+  },
+  {
+    "id": "fees-installment-plan",
+    "category": "Finance",
+    "question": "Can I pay tuition in installments?",
+    "answer": "Installment options may be available for eligible students through the finance office. You need to apply before the fee deadline.",
+    "keywords": ["installment", "tuition", "finance office", "fee deadline"]
+  },
+  {
+    "id": "scholarship-application",
+    "category": "Scholarships",
+    "question": "When can I apply for scholarships?",
+    "answer": "Scholarship calls are released each semester on the student portal. Apply within the announced window and upload required documents.",
+    "keywords": ["scholarship", "apply", "semester", "portal"]
+  },
+  {
+    "id": "scholarship-renewal",
+    "category": "Scholarships",
+    "question": "How do I renew my scholarship?",
+    "answer": "Scholarship renewal usually requires maintaining minimum GPA and attendance. Submit the renewal form before the deadline each academic year.",
+    "keywords": ["scholarship renewal", "minimum GPA", "attendance", "deadline"]
+  },
+  {
+    "id": "portal-reset-password",
+    "category": "IT Support",
+    "question": "How do I reset my student portal password?",
+    "answer": "Use the Forgot Password option on the portal login page and verify with your registered email or phone OTP.",
+    "keywords": ["reset password", "student portal", "forgot password", "OTP"]
+  },
+  {
+    "id": "portal-update-contact",
+    "category": "Student Services",
+    "question": "How can I update my phone number or email address?",
+    "answer": "You can update contact details from the profile section in the student portal. Some changes may require OTP verification.",
+    "keywords": ["update contact", "phone number", "email", "profile"]
+  },
+  {
+    "id": "it-helpdesk-contact",
+    "category": "IT Support",
+    "question": "How do I contact the IT helpdesk?",
+    "answer": "Raise a support ticket through the IT helpdesk portal or email the central support address listed on the website.",
+    "keywords": ["IT helpdesk", "support ticket", "technical issue", "email support"]
+  },
+  {
+    "id": "it-campus-wifi",
+    "category": "IT Support",
+    "question": "I cannot log in to campus Wi-Fi. What should I do?",
+    "answer": "Verify your student credentials, forget and reconnect to the network, and contact IT helpdesk if login still fails.",
+    "keywords": ["wifi", "campus internet", "login issue", "network"]
+  },
+  {
+    "id": "library-hours",
+    "category": "Library",
+    "question": "What are the library opening hours?",
+    "answer": "The central library is generally open Monday to Saturday during working hours, with extended hours in exam weeks.",
+    "keywords": ["library hours", "opening time", "exam week"]
+  },
+  {
+    "id": "library-borrow-limit",
+    "category": "Library",
+    "question": "How many books can I borrow from the library?",
+    "answer": "Borrow limits depend on your program, but most students can borrow between 3 and 6 books at a time.",
+    "keywords": ["borrow books", "library limit", "loan"]
+  },
+  {
+    "id": "library-late-return",
+    "category": "Library",
+    "question": "Is there a fine for returning books late?",
+    "answer": "Yes, overdue books usually incur a daily fine based on library rules. Clear dues before exams or graduation processing.",
+    "keywords": ["library fine", "late return", "overdue"]
+  },
+  {
+    "id": "records-bonafide",
+    "category": "Academic Records",
+    "question": "How do I get a bonafide certificate?",
+    "answer": "Submit a certificate request through the student portal or records section. Issuance is typically completed within a few working days.",
+    "keywords": ["bonafide certificate", "student certificate", "records"]
+  },
+  {
+    "id": "records-transcript-request",
+    "category": "Academic Records",
+    "question": "How can I request official transcripts?",
+    "answer": "Place a transcript request through the academic records office or portal and pay the applicable processing fee.",
+    "keywords": ["official transcript", "academic records", "processing fee"]
+  },
+  {
+    "id": "records-degree-audit",
+    "category": "Academic Records",
+    "question": "Where can I view my degree audit status?",
+    "answer": "Degree audit and completion progress are available in the academics section of the student portal.",
+    "keywords": ["degree audit", "graduation status", "completion progress"]
+  },
+  {
+    "id": "graduation-convocation",
+    "category": "Graduation",
+    "question": "How do I register for convocation?",
+    "answer": "Convocation registration opens after final results are published. Complete the registration form and pay convocation fee if applicable.",
+    "keywords": ["convocation", "graduation", "register", "final results"]
+  },
+  {
+    "id": "idcard-reissue",
+    "category": "Student Services",
+    "question": "What should I do if I lose my student ID card?",
+    "answer": "Report the loss to student services and apply for a reissue. You may need to submit ID proof and pay a replacement fee.",
+    "keywords": ["lost ID card", "reissue", "replacement fee", "student services"]
+  },
+  {
+    "id": "hostel-allotment",
+    "category": "Hostel",
+    "question": "How are hostel rooms allocated?",
+    "answer": "Hostel allocation is typically based on availability, eligibility, and priority rules published by the hostel office.",
+    "keywords": ["hostel room", "allocation", "eligibility", "availability"]
+  },
+  {
+    "id": "hostel-guest-policy",
+    "category": "Hostel",
+    "question": "Are guests allowed in the hostel?",
+    "answer": "Guest entry is controlled by hostel policy and timing rules. Students must follow visitor log and permission procedures.",
+    "keywords": ["hostel guest", "visitor policy", "permission"]
+  },
+  {
+    "id": "transport-bus-pass",
+    "category": "Transport",
+    "question": "How can I apply for a campus bus pass?",
+    "answer": "Apply through the transport desk or portal during the transport enrollment window and upload the required documents.",
+    "keywords": ["bus pass", "transport", "enrollment window"]
+  },
+  {
+    "id": "transport-parking-permit",
+    "category": "Transport",
+    "question": "How do I get a student parking permit?",
+    "answer": "Student parking permits can be requested through campus transport or security offices, subject to slot availability and rules.",
+    "keywords": ["parking permit", "vehicle pass", "transport office"]
+  },
+  {
+    "id": "health-clinic-appointment",
+    "category": "Health Services",
+    "question": "How do I book an appointment at the campus clinic?",
+    "answer": "Book clinic appointments through the health services desk or online booking link, depending on campus procedure.",
+    "keywords": ["campus clinic", "health services", "appointment"]
+  },
+  {
+    "id": "wellness-counseling",
+    "category": "Wellness",
+    "question": "Is student counseling available on campus?",
+    "answer": "Yes, counseling services are available for academic stress, mental wellness, and personal support through student wellness center.",
+    "keywords": ["counseling", "mental health", "wellness center", "support"]
+  },
+  {
+    "id": "support-disability-accommodation",
+    "category": "Accessibility",
+    "question": "How can I request disability accommodations?",
+    "answer": "Contact the accessibility office with medical documentation to request classroom, exam, or campus support accommodations.",
+    "keywords": ["disability accommodation", "accessibility", "medical documentation"]
+  },
+  {
+    "id": "career-internship-support",
+    "category": "Career Services",
+    "question": "Does the college provide internship support?",
+    "answer": "Career services provides internship listings, resume reviews, and placement guidance for eligible students.",
+    "keywords": ["internship support", "career services", "resume review", "placement"]
+  },
+  {
+    "id": "complaints-grievance-cell",
+    "category": "Student Services",
+    "question": "How do I file a student grievance?",
+    "answer": "Submit grievances through the online grievance portal or student affairs office. You can track status using the complaint reference number.",
+    "keywords": ["grievance", "complaint", "student affairs", "portal"]
+  },
+  {
+    "id": "security-emergency-contact",
+    "category": "Security",
+    "question": "Who should I contact in a campus emergency?",
+    "answer": "For emergencies, contact campus security immediately and follow the emergency helpline process listed on your campus ID and website.",
+    "keywords": ["campus emergency", "security", "helpline", "urgent"]
+  },
+  {
+    "id": "lab-after-hours-access",
+    "category": "Facilities",
+    "question": "Can students access computer labs after regular hours?",
+    "answer": "After-hours lab access depends on department policy and supervisor approval. Check the facility timing notice before planning visits.",
+    "keywords": ["lab access", "after hours", "computer lab", "department policy"]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "campus-faq-copilot-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo app that answers campus/student FAQs using LangChain + LangGraph with LangSmith tracing.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "ask": "node src/index.js",
+    "eval": "node src/eval.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.36",
+    "@langchain/langgraph": "^0.2.63",
+    "@langchain/openai": "^0.4.4",
+    "dotenv": "^16.4.5",
+    "langchain": "^0.3.20"
+  }
+}
